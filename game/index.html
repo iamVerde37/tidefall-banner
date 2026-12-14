@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDEFALL BANNER — a turn-based tactics campaign</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #070d18; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center;
+         background: radial-gradient(1200px 600px at 50% 30%, #14324a 0%, #070d18 70%); }
+  #stage { position: relative; }
+  canvas { display: block; border-radius: 10px; box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(255,209,102,.25);
+           cursor: pointer; background: #0b1626; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="bg" width="1280" height="480" aria-label="Tidefall Banner tactics game"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
